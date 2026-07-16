@@ -3,10 +3,11 @@
 ## What this project is
 A one-page HTML guide (`index.html`) to send David so he can, unassisted:
 1. Create a Claude.ai account and subscribe to Pro
-2. Install and sign in to the **Claude desktop app** (no terminal, no CLI)
-3. Set up a "News Reports" Project with saved preferences and a report format, using
-   Claude.ai's Projects feature (custom instructions) instead of CLAUDE.md/agent files
-4. Run his first report and know how to give feedback that improves future runs
+2. Set up a "News Reports" Project with saved preferences and a report format, using
+   Claude.ai's Projects feature (custom instructions) instead of CLAUDE.md/agent files -
+   all inside claude.ai in his web browser, no app install required
+3. Run his first report, know how to save a copy of it, and know how to give feedback
+   that improves future runs
 
 David's end goal: a "local & recent news" report generator he can trigger on demand,
 tailored to parameters he sets once (topics, geography, tone, length) and refined via
@@ -29,8 +30,8 @@ revisited with the user, not quietly worked around.
 - Explain *why* a step matters in one line, not just *what* to click - David should be able
   to troubleshoot minor UI drift on claude.ai without needing to come back to us.
 - Progress checkboxes (localStorage) so David can leave and resume the guide.
-- Keep every step inside the Claude desktop app / claude.ai web UI. No terminal, no
-  installers beyond the Claude app itself, no file paths to type.
+- Keep every step inside claude.ai in a web browser. No terminal, no app installers, no
+  file paths to type.
 - Palette: light, calm, blue-toned - not stark white, not dark mode. David should not need
   to fight his system theme to read this comfortably.
 - The progress bar (`.sticky-progress`) stays pinned to the top on scroll so David always

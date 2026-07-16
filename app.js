@@ -22,6 +22,10 @@
     document.getElementById("progressCount").textContent = count;
     var pct = total ? Math.round((count / total) * 100) : 0;
     document.getElementById("progressBar").style.width = pct + "%";
+
+    var complete = total > 0 && count === total;
+    document.getElementById("progressTrack").classList.toggle("complete", complete);
+    document.getElementById("stickyProgress").classList.toggle("complete", complete);
   }
 
   function initCheckboxes() {
@@ -66,8 +70,39 @@
     });
   }
 
+  function initFaq() {
+    document.querySelectorAll(".faq details").forEach(function (details) {
+      var summary = details.querySelector("summary");
+      var content = details.querySelector(".faq-content");
+      if (!summary || !content) return;
+
+      summary.addEventListener("click", function (e) {
+        e.preventDefault();
+
+        if (details.open) {
+          content.style.maxHeight = content.scrollHeight + "px";
+          requestAnimationFrame(function () {
+            content.style.maxHeight = "0px";
+          });
+          content.addEventListener("transitionend", function handler() {
+            details.open = false;
+            content.removeEventListener("transitionend", handler);
+          }, { once: true });
+        } else {
+          details.open = true;
+          content.style.maxHeight = content.scrollHeight + "px";
+          content.addEventListener("transitionend", function handler() {
+            content.style.maxHeight = "none";
+            content.removeEventListener("transitionend", handler);
+          }, { once: true });
+        }
+      });
+    });
+  }
+
   document.addEventListener("DOMContentLoaded", function () {
     initCheckboxes();
     initCopyButtons();
+    initFaq();
   });
 })();

@@ -1,5 +1,34 @@
 # Changelog
 
+## v0.06
+- Added small polish/flair throughout:
+  - checkbox pops when a step is checked
+  - step card gets a brief highlight flash when marked done
+  - FAQ answers expand/collapse with a smooth slide instead of snapping open (JS-driven
+    height animation, since the pure-CSS grid trick didn't reliably override the
+    browser's native hide-on-close behavior)
+  - copy button gives a small pop on "Copied!"
+  - progress bar glows and the label swaps to a completion message once every step
+    is checked
+
+## v0.05
+- Hardened the Project Instructions template (Step 4): added date grounding, a
+  no-fabrication/no-padding rule for missing news, story ordering and de-dup rules, an
+  "if uncertain, say so" rule, and a no-em-dash rule for generated reports - carried over
+  from Ben's own working style, adapted for David's use case.
+- Progress bar is now a rainbow gradient instead of a flat green fill, sized so
+  completing steps reveals more of a fixed rainbow rather than stretching one to fit.
+
+## v0.04
+- Dropped the desktop app download/install steps (old Steps 3-4) - no functional
+  advantage over using claude.ai directly in a browser for this workflow. Guide is now
+  7 steps instead of 9, entirely browser-based.
+- Added a note in the intro clarifying that reports are not automatic - David has to
+  ask for a new one each time, there's no background schedule.
+- Added guidance in the "run your first report" step on how to actually save a report
+  (copy the text out - Claude doesn't save it as a file anywhere).
+- Updated FAQ, README, and CLAUDE.md to match the browser-only flow.
+
 ## v0.03
 - Deepened and muted the blue color palette across several passes for better contrast
   and a calmer feel.
