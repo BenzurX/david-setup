@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Set up Guide for Claude</title>
+<link rel="stylesheet" href="style.css?v=7">
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap hero-inner">
+    <div class="hero-text">
+      <p class="eyebrow">A step-by-step setup guide for David</p>
+      <h1>Set up Claude, Davy! 😜</h1>
+      <p class="sub">Follow these steps in order. Each one builds on the last. You can close this page any time - your progress is saved on this device, and you can pick up right where you left off. No coding or terminal use required.</p>
+    </div>
+    <img src="images/david.png" alt="David" class="hero-photo">
+  </div>
+</header>
+
+<div class="sticky-progress">
+  <div class="wrap">
+    <div class="progress-track">
+      <div class="progress-bar" id="progressBar"></div>
+    </div>
+    <p class="progress-label"><span id="progressCount">0</span> of <span id="progressTotal">0</span> steps complete</p>
+  </div>
+</div>
+
+<main class="wrap">
+
+  <section class="intro-card">
+    <h2>What you're building</h2>
+    <p>By the end of this guide, you'll be able to open Claude and ask for "this week's report" - and get back a polished, professionally formatted news report, tailored to the topics, locations, and tone you choose, pulled from recent local and national sources. You'll also know how to give feedback so every future report gets closer to what you actually want, without repeating yourself.</p>
+    <p>You do not need any coding or terminal experience. Everything happens inside the Claude desktop app. Every piece of text you need to copy has a <strong>Copy</strong> button next to it - just click it and paste where instructed.</p>
+  </section>
+
+  <!-- STEP 1 -->
+  <section class="step" data-step="1">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 1</span>
+        <h2>Create your Claude account</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <ol class="substeps">
+        <li>Go to <a href="https://claude.ai" target="_blank" rel="noopener noreferrer">claude.ai</a> in your web browser.</li>
+        <li>Click <strong>Sign up</strong> and register with your email address (or continue with Google).</li>
+        <li>Verify your email if prompted - check your inbox for a confirmation link.</li>
+      </ol>
+      <p class="why">Why: this is your personal account. Everything you set up later - preferences, report history, billing - lives under this one login.</p>
+    </div>
+  </section>
+
+  <!-- STEP 2 -->
+  <section class="step" data-step="2">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 2</span>
+        <h2>Subscribe to Claude Pro ($20/mo)</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <ol class="substeps">
+        <li>While logged in, click your profile icon (bottom left) and choose
+          <strong>Upgrade plan</strong> - or go to <a href="https://claude.ai/upgrade" target="_blank" rel="noopener noreferrer">claude.ai/upgrade</a>.</li>
+        <li>Select the <strong>Pro</strong> plan and complete checkout.</li>
+        <li>Confirm you see "Pro" next to your name once billing completes.</li>
+      </ol>
+      <p class="why">Why: the free plan has message limits too low for research-heavy report generation, and Pro includes the web search feature your reports depend on.</p>
+    </div>
+  </section>
+
+  <!-- STEP 3 -->
+  <section class="step" data-step="3">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 3</span>
+        <h2>Download the Claude desktop app</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <ol class="substeps">
+        <li>Go to <a href="https://claude.ai/download" target="_blank" rel="noopener noreferrer">claude.ai/download</a>.</li>
+        <li>Download the version for your computer (Windows or Mac) and open the installer.</li>
+        <li>Follow the on-screen install steps - click through the defaults, no settings to change.</li>
+      </ol>
+      <p class="why">Why: the desktop app is the same Claude you already used in the browser, just easier to keep open and get back to - no separate tools to install.</p>
+    </div>
+  </section>
+
+  <!-- STEP 4 -->
+  <section class="step" data-step="4">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 4</span>
+        <h2>Sign in to the desktop app</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <ol class="substeps">
+        <li>Open the Claude app you just installed.</li>
+        <li>Sign in with the same account and Pro plan from Steps 1-2.</li>
+        <li>You should land on a chat screen - that means you're ready.</li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- STEP 5 -->
+  <section class="step" data-step="5">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 5</span>
+        <h2>Create your "News Reports" project</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <p>A "Project" is a dedicated space in Claude that remembers your preferences every time, so you never have to re-explain what you want.</p>
+      <ol class="substeps">
+        <li>In the left sidebar, click <a href="https://claude.ai/projects" target="_blank" rel="noopener noreferrer">Projects</a>.</li>
+        <li>Click <strong>Create project</strong> (or the <strong>+</strong> button).</li>
+        <li>Name it <strong>News Reports</strong> and save.</li>
+      </ol>
+      <p class="why">Why: every report you run inside this project will automatically follow the preferences you set in the next step - no repeating instructions.</p>
+    </div>
+  </section>
+
+  <!-- STEP 6 -->
+  <section class="step" data-step="6">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 6</span>
+        <h2>Set your preferences and report format</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <p>This one block of text tells Claude exactly what you want in every report and exactly how to format it, so results look professional and consistent every time.</p>
+      <ol class="substeps">
+        <li>Inside your <strong>News Reports</strong> project, look for
+          <strong>Project instructions</strong> (sometimes called "Custom instructions") and click to edit it.</li>
+        <li>Copy the template below, fill in the bracketed parts with your own answers, and paste the whole thing in.</li>
+        <li>Save.</li>
+      </ol>
+      <div class="code-block" data-copy="You are helping me generate a recurring local and regional news report.
+
+MY PREFERENCES
+- Location(s): [e.g. Springfield, IL]
+- Topics I care about: [e.g. local government, school board decisions, small business]
+- Topics to exclude: [e.g. sports, celebrity news]
+- Time window: [e.g. past 7 days]
+- Tone: [e.g. neutral, concise, like an executive briefing]
+- Length: [e.g. 5-8 stories]
+- Preferred sources: [optional - leave blank if none]
+
+REPORT FORMAT
+Always format the report exactly like this:
+
+# [Location] News Report - [Date]
+
+## Executive Summary
+2-4 sentences on the most important developments this period.
+
+## [Topic Category]
+### Headline
+One paragraph summary. Source: [Publication], [Date]. [Link]
+
+## Sources
+- List every source and link used, one per line
+
+RESEARCH RULES
+- Only include stories published inside my stated time window.
+- Skip anything on my exclusion list, even if it's popular.
+- Always cite the source and link for every story.
+- Do not add opinions I didn't ask for - report what the sources say.
+
+FEEDBACK
+After every report, ask me what worked and what didn't. If I give feedback, apply it to future reports. If I say to make it permanent, update these project instructions to reflect it so I never have to repeat myself.">
+        <div class="code-label">Project instructions - fill in the brackets first</div>
+        <pre>You are helping me generate a recurring local and regional news report.
+
+MY PREFERENCES
+- Location(s): [e.g. Springfield, IL]
+- Topics I care about: [e.g. local government, school board decisions, small business]
+- Topics to exclude: [e.g. sports, celebrity news]
+- Time window: [e.g. past 7 days]
+- Tone: [e.g. neutral, concise, like an executive briefing]
+- Length: [e.g. 5-8 stories]
+- Preferred sources: [optional - leave blank if none]
+
+REPORT FORMAT
+Always format the report exactly like this:
+
+#  [Location] News Report - [Date]
+
+## Executive Summary
+2-4 sentences on the most important developments this period.
+
+## [Topic Category]
+### Headline
+One paragraph summary. Source: [Publication], [Date]. [Link]
+
+## Sources
+- List every source and link used, one per line
+
+RESEARCH RULES
+- Only include stories published inside my stated time window.
+- Skip anything on my exclusion list, even if it's popular.
+- Always cite the source and link for every story.
+- Do not add opinions I didn't ask for - report what the sources say.
+
+FEEDBACK
+After every report, ask me what worked and what didn't. If I give feedback, apply it to future reports. If I say to make it permanent, update these project instructions to reflect it so I never have to repeat myself.</pre>
+        <button class="copy-btn">Copy</button>
+      </div>
+      <p class="why">Why: Claude reads these instructions automatically every time you chat inside this project - you're teaching it your preferences once, not every report.</p>
+    </div>
+  </section>
+
+  <!-- STEP 7 -->
+  <section class="step" data-step="7">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 7</span>
+        <h2>Turn on web search</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <p>Your report needs to pull in real, current news, so Claude needs permission to
+        search the web.</p>
+      <ol class="substeps">
+        <li>Start a new chat inside your <strong>News Reports</strong> project.</li>
+        <li>Look near the message box for a small icon or toggle labeled
+          <strong>Web search</strong> (often a globe icon).</li>
+        <li>Make sure it's switched on. If you don't see it at all, it may already be on by default for Pro accounts - you can check by asking Claude "do you have web search turned on?"</li>
+      </ol>
+      <p class="why">Why: without this, Claude can only use what it already knows and can't
+        find this week's actual headlines.</p>
+    </div>
+  </section>
+
+  <!-- STEP 8 -->
+  <section class="step" data-step="8">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 8</span>
+        <h2>Run your first report</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <p>In the same chat, inside your <strong>News Reports</strong> project, type:</p>
+      <div class="code-block" data-copy="Generate this week's news report.">
+        <div class="code-label">Your first message to Claude</div>
+        <pre>Generate this week's news report.</pre>
+        <button class="copy-btn">Copy</button>
+      </div>
+      <p>Claude will research and write the report right there in the chat, following the preferences and format you saved in Step 6. It should also ask how it went - that's expected, see Step 9.</p>
+    </div>
+  </section>
+
+  <!-- STEP 9 -->
+  <section class="step" data-step="9">
+    <div class="step-head">
+      <label class="step-check"><input type="checkbox" class="step-box"><span class="checkmark"></span></label>
+      <div>
+        <span class="step-num">Step 9</span>
+        <h2>Give feedback - every time</h2>
+      </div>
+    </div>
+    <div class="step-body">
+      <p>After each report, just tell Claude what you thought, in plain language. Examples:</p>
+      <ul class="feedback-examples">
+        <li>"Too much on X, I don't care about that."</li>
+        <li>"I want more on local school board decisions specifically."</li>
+        <li>"This was too long, cut it down to 5 stories max."</li>
+        <li>"Great, this is exactly right - keep doing this from now on."</li>
+      </ul>
+      <p>If you want the change to stick for every future report, add "I prefer this moving forward" or "remember to do it this way from now on" - Claude will update your saved project instructions so you never have to re-explain it.</p>
+    </div>
+  </section>
+
+  <section class="faq intro-card">
+    <h2>If something goes wrong</h2>
+    <details>
+      <summary>I can't find "Projects" or "Project instructions" in the app</summary>
+      <p>Make sure you're signed in with your Pro account - Projects is a Pro feature. Look in the left-hand sidebar; if the app window is narrow, you may need to expand it or look for a menu icon to reveal the sidebar.</p>
+    </details>
+    <details>
+      <summary>The report seems to be using old or made-up information</summary>
+      <p>Double check web search is turned on (Step 7) and that you started a new chat after turning it on. You can also just ask directly: "Are you using live web search for this?"</p>
+    </details>
+    <details>
+      <summary>I want a report on a completely different topic, just once</summary>
+      <p>Just ask directly, e.g. "Generate a one-off report on [topic], don't make this permanent." Your saved preferences won't change unless you say so.</p>
+    </details>
+    <details>
+      <summary>I accidentally started a report outside my News Reports project</summary>
+      <p>No harm done - just navigate back to the <strong>News Reports</strong> project in the sidebar and start a new chat there. Only chats inside the project use your saved preferences.</p>
+    </details>
+  </section>
+
+</main>
+
+<footer class="wrap">
+  <p>Questions along the way? Reach out and we'll help you get unstuck.</p>
+</footer>
+
+<script src="app.js?v=7"></script>
+</body>
+</html>
